@@ -15,7 +15,11 @@ After the sixteen byte signature, `mhfdat.bin` has a pointer array, which is use
 
 <details>
 
-<summary>Pointer Array</summary>
+<summary> Details </summary>
+
+### Top-level Pointer array details
+
+There are a lot of pointers and I'm writing this table by hand so this is going to take a while, sit tight.
 
 * Position: The location of the pointer in the file
 * Address of discovery: Where this pointer was discovered when decompiling Frontier. This location is the offset of the instruction from the file's start. Ghidra names it the "Byte Source Offset"
@@ -43,5 +47,51 @@ After the sixteen byte signature, `mhfdat.bin` has a pointer array, which is use
 | `0x06c` | `[mhfo-hd.dll + 0xaf48b2]` | `soStringArm` | Array of Arm Armor Names |
 | `0x070` | `[mhfo-hd.dll + 0xaf48fd]` | `soStringWaist` | Array of Waist Armor Names |
 | `0x074` | `[mhfo-hd.dll + 0xaf4941]` | `soStringLeg` | Array of Leg Armor Names |
+| `0x078` | `[mhfo-hd.dll + 0xaf4963]` | | Array of Equipment Description Strings |
+| `0x07c` | `[mhfo-hd.dll + 0xaf49a6]` | `soMelee` | Melee Weapon Data |
+| `0x080` | `[mhfo-hd.dll + 0xaf4a34]` | `soRanged` | Ranged Weapon Data |
+| `0x084` | `[mhfo-hd.dll + 0xaf4a5d]` | `soStringRanged` | Array Ranged Weapon Names |
+| `0x088` | `[mhfo-hd.dll + 0xaf49cd]` | `soStringMelee` | Array of Melee Weapon Names |
+| `0x08c` | `[mhfo-hd.dll + 0xaf49d3]` | | Array of Melee Weapon Descriptions |
+| `0x090` | `[mhfo-hd.dll + 0xaf4a63]` | | Array of Ranged Weapon Descriptions |
+| `0x094` |
+| `0x098` |
+| `0x09c` |
+| `0x0a0` |
+| `0x0a4` |
+| `0x0a8` |
+| `0x0ac` |
+| `0x0b0` |
+| `0x0b4` |
+| `0x0b8` |
+| `0x0bc` |
+| `0x0c0` |
+| `0x0c4` |
+| `0x0c8` |
+| `0x0cc` |
+| `0x0d0` |
+| `0x0d4` |
+| `0x0d8` |
+| `0x0dc` |
+| `0x0e0` |
+| `0x0e4` |
+| `0x0e8` |
+| `0x0ec` |
+| `0x0f0` |
+| `0x0f4` |
+| `0x0f8` |
+| `0x0fc` | `[mhfo-hd.dll + 0xaf4db5]` | `soItemData` | Item Data |
+| `0x100` | `[mhfo-hd.dll + 0xaf4da3]` | `soStringItem` | Item Names |
+| `0x104` |
+| `0x108` |
+| `0x10c` |
+| `0x110` |
+| `0x114` |
+| `0x118` |
+| `0x11c` |
+| `0x120` | `[mhfo-hd.dll + 0xaf4e5a]` | `soCarves` | Carve Drop Data |
+| `0x124` | `[mhfo-hd.dll + 0xaf4e82]` | `soPartBreaks` | Part Break Data |
+| `0x128` | 
+| `0x12c` | `[mhfo-hd.dll + 0xaf4eb8]` | `soStrItemDesc` | Item Descriptions |
  
 </details>
