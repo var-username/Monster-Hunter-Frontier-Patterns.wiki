@@ -28,7 +28,7 @@ There are a lot of pointers and I'm writing this table by hand so this is going 
 
 |Position|Address of discovery|Aliases|Comments|
 |--------|--------------------|-------|--------|
-| `0x010` | `[mhfo-hd.dll + 0xaf46a3]` | | Seems to point to an array of important constants, such as the number of items in the game |
+| `0x010` | `[mhfo-hd.dll + 0xaf46a3]` | `important_nums` | Seems to point to an array of important constants, such as the number of items in the game |
 | `0x014` - `0x030` | N/A | | Empty, perhaps remnants of an older structure |
 | `0x034` | `[mhfo-hd.dll + 0xaf47cc]` | `armorForging` | Points to an array of armor forging data structs |
 | `0x038` | `[mhfo-hd.dll + 0xaf47cf]` | `otherWeaponForging` | Array of miscellaneous weapon forging data |
